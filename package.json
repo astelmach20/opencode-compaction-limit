@@ -1,0 +1,18 @@
+{
+  "name": "opencode-compaction-limit",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that auto-compacts every model at the same token count",
+  "license": "MIT",
+  "author": "Andrew Stelmach",
+  "type": "module",
+  "homepage": "https://github.com/astelmach20/opencode-compaction-limit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/astelmach20/opencode-compaction-limit.git"
+  },
+  "bugs": { "url": "https://github.com/astelmach20/opencode-compaction-limit/issues" },
+  "keywords": ["opencode", "opencode-plugin", "compaction", "context"],
+  "exports": { ".": "./index.ts" },
+  "files": ["index.ts"],
+  "scripts": { "test": "node --test" }
+}
